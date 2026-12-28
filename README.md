@@ -17,7 +17,7 @@ La interfaz consume `GET /stats`, `POST /register` y `POST /verify`; no implemen
 2. `.env.production` configura el backend público actual (`https://campusrd.onrender.com`). En Vercel puedes definir `VITE_API_URL` en Production para reemplazarlo. Se añade `/api/v1/waitlist` automáticamente; también puedes proporcionar esa ruta completa. El build se detiene si la URL efectiva apunta a HTTP/localhost.
 3. En Java, permite CORS desde el dominio final de CampusRD para `GET`, `POST` y `OPTIONS`, incluido el encabezado `Content-Type`. El proxy de Vite solo sirve para desarrollo.
 4. Confirma que el backend público, el envío de códigos OTP y los límites de solicitudes están operativos antes de abrir el registro.
-5. Añade el dominio final en Vercel y actualiza `og:url`/`og:image` si se usa una URL social absoluta.
+5. Añade el dominio final en Vercel y actualiza las URL absolutas `og:image` y `twitter:image` si cambia el dominio.
 
 El frontend mantiene las rutas `/privacy` y `/terms` mediante el rewrite de Vercel. El aviso legal incluido es una versión inicial y debe revisarse antes del lanzamiento público.
 
